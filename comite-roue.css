@@ -6,12 +6,12 @@
 
 @font-face {
   font-family: 'Playfair Display';
-  src: url('../../Fonts/Playfair_Display/static/PlayfairDisplay-Regular.ttf') format('truetype');
+  src: url('fonts/PlayfairDisplay-Regular.ttf') format('truetype');
   font-weight: 400;
 }
 @font-face {
   font-family: 'Playfair Display';
-  src: url('../../Fonts/Playfair_Display/static/PlayfairDisplay-SemiBold.ttf') format('truetype');
+  src: url('fonts/PlayfairDisplay-SemiBold.ttf') format('truetype');
   font-weight: 600;
 }
 
