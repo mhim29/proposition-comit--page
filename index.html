@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Comité — Prototype Roue 3D | Château de Miremont</title>
+  <link rel="stylesheet" href="comite-roue.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="../../tests Logo/assets-propres-v4-6/logo-v4-6-apercu.png" alt="Logo Cercle International du Château de Miremont" />
+      <div class="brand-text">
+        <h1>Cercle International</h1>
+        <span>Comité du Château de Miremont</span>
+      </div>
+    </div>
+    <div class="header-controls">
+      <button id="btnWheel" class="btn-pill active" type="button">Vue Cercle 3D</button>
+      <button id="btnDir" class="btn-pill" type="button">Vue Annuaire</button>
+    </div>
+  </header>
+
+  <section class="hero-intro">
+    <p class="eyebrow">Qui sommes-nous · Prototype interactif</p>
+    <h2>Les Membres du Cercle</h2>
+    <p>Survolez un portrait pour découvrir le membre · 1er clic : résumé · 2e clic : biographie complète · 3e clic : retour au cercle.</p>
+  </section>
+
+  <main id="wheelStage" class="wheel-stage" aria-label="Roue interactive des membres du comité">
+    <div class="orbit-halo"></div>
+    <div class="wheel-center-hint">
+      <span>Le Cercle</span>
+      <small id="memberCount"></small>
+    </div>
+    <div id="wheelRing" class="wheel-ring"></div>
+  </main>
+
+  <section id="directoryView" class="directory-view" aria-label="Vue annuaire du comité"></section>
+
+  <footer class="stage-footer">
+    Glissez horizontalement ou utilisez la molette pour faire tourner le cercle · Données chargées dynamiquement depuis <code>comite.json</code>
+  </footer>
+
+  <!-- 3-Click Focus Modal -->
+  <div id="focusBackdrop" class="focus-backdrop" role="dialog" aria-modal="true" aria-labelledby="focusName">
+    <article id="focusCard" class="focus-card">
+      <div class="focus-body">
+        <img id="focusPhoto" class="focus-photo" src="" alt="" />
+        <div class="focus-meta">
+          <span id="stepBadge" class="step-badge">1er clic · Aperçu</span>
+          <h3 id="focusName"></h3>
+          <p id="focusRole" class="role"></p>
+          <p id="focusSummary" class="summary-text"></p>
+          <p id="focusBio" class="full-bio-text"></p>
+        </div>
+      </div>
+      <div class="focus-footer">
+        <span>Échap ou clic extérieur pour fermer</span>
+        <span id="ctaHint" class="cta-hint">Cliquer pour la biographie complète →</span>
+      </div>
+    </article>
+  </div>
+
+  <script src="comite-data.js"></script>
+  <script src="comite-roue.js"></script>
+</body>
+</html>
