@@ -5,7 +5,8 @@ window.COMITE_DATA = [
     "fonction": "Propriétaire & CEO",
     "photo": "images/comite/charles-antoine.jpeg",
     "resume": "Propriétaire & Directeur financier",
-    "bio": "Propriétaire & Directeur financier"
+    "bio": "Propriétaire & Directeur financier",
+    "secteur": "Direction"
   },
   {
     "id": "nicolas-paternostre",
@@ -13,7 +14,8 @@ window.COMITE_DATA = [
     "fonction": "Propriétaire & Directeur financier",
     "photo": "images/comite/nicolas-paternostre.jpeg",
     "resume": "Directeur de l'Académie - Responsable des Investisseurs",
-    "bio": "Directeur de l'Académie - Responsable des Investisseurs"
+    "bio": "Directeur de l'Académie - Responsable des Investisseurs",
+    "secteur": "Direction"
   },
   {
     "id": "bernard-coupez",
@@ -21,7 +23,8 @@ window.COMITE_DATA = [
     "fonction": "Directeur de l'Académie - Responsable des Investisseurs",
     "photo": "images/comite/bernard-coupez.jpeg",
     "resume": "Adjointe CEO\nResponsable communication\nCoordinatrice Ambassadeurs",
-    "bio": "Adjointe CEO\nResponsable communication\nCoordinatrice Ambassadeurs"
+    "bio": "Adjointe CEO\nResponsable communication\nCoordinatrice Ambassadeurs",
+    "secteur": "Académie & Affaires"
   },
   {
     "id": "benedicte",
@@ -29,7 +32,8 @@ window.COMITE_DATA = [
     "fonction": "Adjointe CEO\nResponsable communication\nCoordinatrice Ambassadeurs",
     "photo": "images/comite/benedicte.jpeg",
     "resume": "Adjoint CEO Coordinateur",
-    "bio": "Adjoint CEO Coordinateur"
+    "bio": "Adjoint CEO Coordinateur",
+    "secteur": "Direction"
   },
   {
     "id": "herve",
@@ -37,7 +41,8 @@ window.COMITE_DATA = [
     "fonction": "Adjoint CEO Coordinateur",
     "photo": "images/comite/herve.jpeg",
     "resume": "Ambassadrice",
-    "bio": "Ambassadrice"
+    "bio": "Ambassadrice",
+    "secteur": "Direction"
   },
   {
     "id": "alice",
@@ -45,7 +50,8 @@ window.COMITE_DATA = [
     "fonction": "Ambassadrice",
     "photo": "images/comite/alice.jpeg",
     "resume": "Ambassadrice",
-    "bio": "Ambassadrice"
+    "bio": "Ambassadrice",
+    "secteur": "Ambassadeurs"
   },
   {
     "id": "david-blondeel",
@@ -53,7 +59,8 @@ window.COMITE_DATA = [
     "fonction": "Avocat d'Affaires, Droit des entreprises\n& cofondateur de Seneffe Entreprises",
     "photo": "images/comite/david-blondeel.jpeg",
     "resume": "David Blondeel, Avocat d'Affaires, Droit des entreprises\n& cofondateur de Seneffe Entreprises au sein du Cercle International du Château de Miremont.",
-    "bio": "David Blondeel, Avocat d'Affaires, Droit des entreprises\n& cofondateur de Seneffe Entreprises au sein du Cercle International du Château de Miremont."
+    "bio": "David Blondeel, Avocat d'Affaires, Droit des entreprises\n& cofondateur de Seneffe Entreprises au sein du Cercle International du Château de Miremont.",
+    "secteur": "Académie & Affaires"
   },
   {
     "id": "kishor",
@@ -61,7 +68,8 @@ window.COMITE_DATA = [
     "fonction": "Responsable pour l'Inde",
     "photo": "images/comite/kishor.jpeg",
     "resume": "Assistant pour l'Inde",
-    "bio": "Assistant pour l'Inde"
+    "bio": "Assistant pour l'Inde",
+    "secteur": "Ambassadeurs"
   },
   {
     "id": "tejesh",
@@ -69,7 +77,8 @@ window.COMITE_DATA = [
     "fonction": "Assistant pour l'Inde",
     "photo": "images/comite/tejesh.jpeg",
     "resume": "Relations économiques internationales - Immobilier - Développement commercial",
-    "bio": "Relations économiques internationales - Immobilier - Développement commercial"
+    "bio": "Relations économiques internationales - Immobilier - Développement commercial",
+    "secteur": "Ambassadeurs"
   },
   {
     "id": "fred-meysman",
@@ -77,7 +86,8 @@ window.COMITE_DATA = [
     "fonction": "Chef pâtissier & Maître chocolatier",
     "photo": "images/comite/fred-meysman.jpeg",
     "resume": "Maître torréfactrice, sommelière du café",
-    "bio": "Maître torréfactrice, sommelière du café"
+    "bio": "Maître torréfactrice, sommelière du café",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "sylvie",
@@ -85,7 +95,8 @@ window.COMITE_DATA = [
     "fonction": "Maître torréfactrice, sommelière du café",
     "photo": "images/comite/sylvie.jpeg",
     "resume": "Fondateur de beBeer, représentant diplomatique, président du RECORB",
-    "bio": "Fondateur de beBeer, représentant diplomatique, président du RECORB"
+    "bio": "Fondateur de beBeer, représentant diplomatique, président du RECORB",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "pascal",
@@ -93,7 +104,8 @@ window.COMITE_DATA = [
     "fonction": "Fondateur de beBeer, représentant diplomatique, président du RECORB",
     "photo": "images/comite/pascal.jpeg",
     "resume": "Vigneron Récoltant Champagne Cheurlin-Dangin",
-    "bio": "Vigneron Récoltant Champagne Cheurlin-Dangin"
+    "bio": "Vigneron Récoltant Champagne Cheurlin-Dangin",
+    "secteur": "Ambassadeurs"
   },
   {
     "id": "thomas-cheurlin",
@@ -101,7 +113,8 @@ window.COMITE_DATA = [
     "fonction": "Vigneron Récoltant Champagne Cheurlin-Dangin",
     "photo": "images/comite/thomas-cheurlin.jpeg",
     "resume": "Thomas Cheurlin, Vigneron Récoltant Champagne Cheurlin-Dangin au sein du Cercle International du Château de Miremont.",
-    "bio": "Thomas Cheurlin, Vigneron Récoltant Champagne Cheurlin-Dangin au sein du Cercle International du Château de Miremont."
+    "bio": "Thomas Cheurlin, Vigneron Récoltant Champagne Cheurlin-Dangin au sein du Cercle International du Château de Miremont.",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "tamara",
@@ -109,7 +122,8 @@ window.COMITE_DATA = [
     "fonction": "Fondatrice & Directrice Artistique - Musique sans Frontières (Monaco)\nMezzo-soprano chanteuse lyrique",
     "photo": "images/comite/tamara.jpeg",
     "resume": "Fondatrice de Thera Clinic (Bien-être)",
-    "bio": "Fondatrice de Thera Clinic (Bien-être)"
+    "bio": "Fondatrice de Thera Clinic (Bien-être)",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "laurenne",
@@ -117,7 +131,8 @@ window.COMITE_DATA = [
     "fonction": "Fondatrice de Thera Clinic (Bien-être)",
     "photo": "images/comite/laurenne.jpeg",
     "resume": "Thérapeute Bien-être",
-    "bio": "Thérapeute Bien-être"
+    "bio": "Thérapeute Bien-être",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "veronique-de-perrault",
@@ -125,7 +140,8 @@ window.COMITE_DATA = [
     "fonction": "Thérapeute Bien-être",
     "photo": "images/comite/veronique-de-perrault.jpeg",
     "resume": "Coach en posture entrepreneuriale et transitions professionnelles",
-    "bio": "Coach en posture entrepreneuriale et transitions professionnelles"
+    "bio": "Coach en posture entrepreneuriale et transitions professionnelles",
+    "secteur": "Gastronomie & Art de Vivre"
   },
   {
     "id": "nicolas-beaubrun",
@@ -133,7 +149,8 @@ window.COMITE_DATA = [
     "fonction": "Fondateur de Trotters TV",
     "photo": "images/comite/nicolas-beaubrun.jpeg",
     "resume": "Directrice de Miremont TV by TrottersTV",
-    "bio": "Directrice de Miremont TV by TrottersTV"
+    "bio": "Directrice de Miremont TV by TrottersTV",
+    "secteur": "Médias & Événements"
   },
   {
     "id": "mareva",
@@ -141,7 +158,8 @@ window.COMITE_DATA = [
     "fonction": "Directrice de Miremont TV by TrottersTV",
     "photo": "images/comite/mareva.jpeg",
     "resume": "Médias",
-    "bio": "Médias"
+    "bio": "Médias",
+    "secteur": "Médias & Événements"
   },
   {
     "id": "philippe-pesca",
@@ -149,7 +167,8 @@ window.COMITE_DATA = [
     "fonction": "Médias",
     "photo": "images/comite/philippe-pesca.jpeg",
     "resume": "Co-responsable",
-    "bio": "Co-responsable"
+    "bio": "Co-responsable",
+    "secteur": "Médias & Événements"
   },
   {
     "id": "medhi",
@@ -157,7 +176,8 @@ window.COMITE_DATA = [
     "fonction": "Co-responsable",
     "photo": "images/comite/medhi.jpeg",
     "resume": "Responsable événementiel",
-    "bio": "Responsable événementiel"
+    "bio": "Responsable événementiel",
+    "secteur": "Direction"
   },
   {
     "id": "loic",
@@ -165,7 +185,120 @@ window.COMITE_DATA = [
     "fonction": "Responsable événementiel",
     "photo": "images/comite/loic.jpeg",
     "resume": "Loïc Lechien, Responsable événementiel au sein du Cercle International du Château de Miremont.",
-    "bio": "Loïc Lechien, Responsable événementiel au sein du Cercle International du Château de Miremont."
+    "bio": "Loïc Lechien, Responsable événementiel au sein du Cercle International du Château de Miremont.",
+    "secteur": "Médias & Événements"
+  }
+];
+window.HONNEUR_DATA = [
+  {
+    "id": "princesse-anne",
+    "marraine": true,
+    "nom": "S.A.R. la Princesse Anne de Bourbon des Deux-Siciles",
+    "fonction": "Marraine du Cercle International",
+    "photo": "images/honneur/princesse-anne.jpeg",
+    "resume": "Marraine d’honneur du Cercle International du Château de Miremont, incarnant l’héritage patrimonial, diplomatique et culturel du domaine.",
+    "bio": "S.A.R. la Princesse Anne de Bourbon des Deux-Siciles accompagne le Cercle International du Château de Miremont en qualité de Marraine.\n\nSon patronage souligne l’attachement du Cercle aux valeurs de transmission, d’élégance diplomatique et de rayonnement culturel international.",
+    "motsCles": "Patrimoine · Diplomatie"
+  },
+  {
+    "id": "jose-queiruga",
+    "marraine": false,
+    "nom": "José Francisco Queiruga",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/jose-queiruga.jpeg",
+    "resume": "Membre d'Honneur du Cercle International, engagé dans le rayonnement et les relations institutionnelles du Château de Miremont.",
+    "bio": "José Francisco Queiruga siège parmi les Membres d'Honneur du Cercle International du Château de Miremont.\n\nIl contribue à la vie du Cercle par son réseau international et son attachement aux valeurs de partage et d'excellence.",
+    "motsCles": "Relations institutionnelles"
+  },
+  {
+    "id": "nabil-ahmad-gamra",
+    "marraine": false,
+    "nom": "Nabil Ahmad Gamra",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/nabil-ahmad-gamra.jpg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont, acteur des échanges internationaux et diplomatiques.",
+    "bio": "Nabil Ahmad Gamra est Membre d'Honneur du Cercle International du Château de Miremont.\n\nSa présence renforce l'ouverture internationale du Cercle et les passerelles économiques et culturelles entre ses membres.",
+    "motsCles": "Diplomatie · International"
+  },
+  {
+    "id": "gabriele-tagi",
+    "marraine": false,
+    "nom": "Gabriele Tagi",
+    "fonction": "Membre d'Honneur · Expert en finance internationale et investissements stratégiques",
+    "photo": "images/honneur/gabriele-tagi.png",
+    "resume": "Expert en finance internationale et investissements stratégiques, Membre d'Honneur du Cercle International.",
+    "bio": "Gabriele Tagi est Membre d'Honneur du Cercle International du Château de Miremont.\n\nExpert en finance internationale et investissements stratégiques, il accompagne la réflexion économique et les échanges stratégiques du Cercle.",
+    "motsCles": "Finance internationale"
+  },
+  {
+    "id": "ramin-hariri",
+    "marraine": false,
+    "nom": "Ramin Hariri",
+    "fonction": "Avocat d'Affaires au barreau de Paris · Membre d'Honneur",
+    "photo": "images/honneur/ramin-hariri.jpeg",
+    "resume": "Avocat d'Affaires au barreau de Paris et Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Ramin Hariri, Avocat d'Affaires au barreau de Paris, est Membre d'Honneur du Cercle International du Château de Miremont.\n\nIl apporte au Cercle son expertise juridique internationale et sa vision des relations économiques transfrontalières.",
+    "motsCles": "Droit des affaires"
+  },
+  {
+    "id": "francois-de-kerchove",
+    "marraine": false,
+    "nom": "François de Kerchove d'Exaerde",
+    "fonction": "Diplomate belge · Relations internationales et coopération institutionnelle",
+    "photo": "images/honneur/francois-de-kerchove.jpeg",
+    "resume": "Diplomate belge spécialisé dans les relations internationales et la coopération institutionnelle, Membre d'Honneur du Cercle.",
+    "bio": "François de Kerchove d'Exaerde, diplomate belge, est Membre d'Honneur du Cercle International du Château de Miremont.\n\nSon parcours au service des relations internationales et de la coopération institutionnelle enrichit la vocation diplomatique du Cercle.",
+    "motsCles": "Diplomatie · Coopération"
+  },
+  {
+    "id": "georges-louis-bouchez",
+    "marraine": false,
+    "nom": "Georges-Louis Bouchez",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/georges-louis-bouchez.svg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Georges-Louis Bouchez est Membre d'Honneur du Cercle International du Château de Miremont.\n\n(Biographie complète et portrait à importer depuis la fiche CV officielle.)",
+    "motsCles": "Vie publique · Institutions"
+  },
+  {
+    "id": "jean-pierre-servel",
+    "marraine": false,
+    "nom": "Jean-Pierre Servel",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/jean-pierre-servel.svg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Jean-Pierre Servel est Membre d'Honneur du Cercle International du Château de Miremont.\n\n(Biographie complète et portrait à importer depuis la fiche CV officielle.)",
+    "motsCles": "Culture · Rayonnement"
+  },
+  {
+    "id": "alain-lalou",
+    "marraine": false,
+    "nom": "Alain Lalou",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/alain-lalou.svg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Alain Lalou est Membre d'Honneur du Cercle International du Château de Miremont.\n\n(Biographie complète et portrait à importer depuis la fiche CV officielle.)",
+    "motsCles": "Affaires · Réseau"
+  },
+  {
+    "id": "skander-baklouti",
+    "marraine": false,
+    "nom": "Skander Baklouti",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/skander-baklouti.svg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Skander Baklouti est Membre d'Honneur du Cercle International du Château de Miremont.\n\n(Biographie complète et portrait à importer depuis la fiche CV officielle.)",
+    "motsCles": "International · Stratégie"
+  },
+  {
+    "id": "aline-rutily",
+    "marraine": false,
+    "nom": "Aline Rutily",
+    "fonction": "Membre d'Honneur du Cercle",
+    "photo": "images/honneur/aline-rutily.svg",
+    "resume": "Membre d'Honneur du Cercle International du Château de Miremont.",
+    "bio": "Aline Rutily est Membre d'Honneur du Cercle International du Château de Miremont.\n\n(Biographie complète et portrait à importer depuis la fiche CV officielle.)",
+    "motsCles": "Arts · Patrimoine"
   }
 ];
 

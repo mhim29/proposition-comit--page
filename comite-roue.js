@@ -1,13 +1,18 @@
 (() => {
-  const members = Array.isArray(window.COMITE_DATA) ? window.COMITE_DATA : [];
+  const allMembers = Array.isArray(window.COMITE_DATA) ? window.COMITE_DATA : [];
+  const honneurMembers = Array.isArray(window.HONNEUR_DATA) ? window.HONNEUR_DATA : [];
+
   const wheelRing = document.getElementById('wheelRing');
   const wheelStage = document.getElementById('wheelStage');
   const directoryView = document.getElementById('directoryView');
+  const sectorFilters = document.getElementById('sectorFilters');
+  const wheelCenterTitle = document.getElementById('wheelCenterTitle');
+  const countBadge = document.getElementById('memberCount');
   const btnWheel = document.getElementById('btnWheel');
   const btnDir = document.getElementById('btnDir');
-  const countBadge = document.getElementById('memberCount');
+  const marraineSlot = document.getElementById('marraineSlot');
+  const honneurGrid = document.getElementById('honneurGrid');
 
-  // Overlay elements
   const backdrop = document.getElementById('focusBackdrop');
   const focusCard = document.getElementById('focusCard');
   const focusPhoto = document.getElementById('focusPhoto');
@@ -18,26 +23,54 @@
   const stepBadge = document.getElementById('stepBadge');
   const ctaHint = document.getElementById('ctaHint');
 
-  if (countBadge) countBadge.textContent = `${members.length} membres (format 931×931)`;
+  let activeSector = 'Tous';
+  let filteredMembers = [...allMembers];
 
-  // 3D Wheel state
   let angle = 0;
-  let velocity = 0.0022;
+  const velocity = 0.0022;
   let isHovering = false;
   let isDragging = false;
   let dragStartX = 0;
   let dragMoved = false;
-
-  // 3-click state: 0 = wheel, 1 = summary, 2 = full bio
   let clickStage = 0;
-  let activeMember = null;
-
   const cards = [];
+
+  function buildSectorFilters() {
+    const sectors = ['Tous', ...Array.from(new Set(allMembers.map(m => m.secteur).filter(Boolean)))];
+    sectorFilters.innerHTML = '';
+    sectors.forEach((sec) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'filter-chip' + (sec === activeSector ? ' active' : '');
+      const count = sec === 'Tous' ? allMembers.length : allMembers.filter(m => m.secteur === sec).length;
+      btn.textContent = `${sec} (${count})`;
+      btn.addEventListener('click', () => {
+        activeSector = sec;
+        filteredMembers = sec === 'Tous' ? [...allMembers] : allMembers.filter(m => m.secteur === sec);
+        angle = 0;
+        buildSectorFilters();
+        updateCenterLabel();
+        buildWheel();
+        buildDirectory();
+      });
+      sectorFilters.appendChild(btn);
+    });
+  }
+
+  function updateCenterLabel() {
+    if (wheelCenterTitle) {
+      wheelCenterTitle.textContent = activeSector === 'Tous' ? 'Le Cercle' : activeSector;
+    }
+    if (countBadge) {
+      const n = filteredMembers.length;
+      countBadge.textContent = `${n} membre${n > 1 ? 's' : ''}`;
+    }
+  }
 
   function buildWheel() {
     wheelRing.innerHTML = '';
     cards.length = 0;
-    members.forEach((m, idx) => {
+    filteredMembers.forEach((m, idx) => {
       const el = document.createElement('div');
       el.className = 'member-card';
       el.innerHTML = `
@@ -63,7 +96,7 @@
 
   function buildDirectory() {
     directoryView.innerHTML = '';
-    members.forEach((m) => {
+    filteredMembers.forEach((m) => {
       const card = document.createElement('article');
       card.className = 'dir-card';
       card.innerHTML = `
@@ -76,15 +109,58 @@
     });
   }
 
+  function buildHonneur() {
+    const marraine = honneurMembers.find(m => m.marraine);
+    const others = honneurMembers.filter(m => !m.marraine);
+
+    if (marraine && marraineSlot) {
+      marraineSlot.innerHTML = `
+        <article class="marraine-card" tabindex="0">
+          <div class="marraine-media">
+            <img src="${marraine.photo}" alt="${marraine.nom}" loading="lazy" />
+          </div>
+          <div class="marraine-content">
+            <span class="honneur-tag">Marraine du Cercle</span>
+            <h3>${marraine.nom}</h3>
+            <p>${marraine.resume}</p>
+            <span class="honneur-cta">Découvrir la biographie</span>
+          </div>
+        </article>
+      `;
+      marraineSlot.querySelector('.marraine-card').addEventListener('click', () => openMemberSummary(marraine));
+    }
+
+    if (honneurGrid) {
+      honneurGrid.innerHTML = '';
+      others.forEach((m) => {
+        const card = document.createElement('article');
+        card.className = 'honneur-card';
+        card.tabIndex = 0;
+        card.innerHTML = `
+          <div class="honneur-media">
+            <img src="${m.photo}" alt="${m.nom}" loading="lazy" />
+          </div>
+          <div class="honneur-card-body">
+            <h4>${m.nom}</h4>
+            <p class="honneur-role">Membre d'Honneur</p>
+            <p class="honneur-keywords">${m.motsCles || ''}</p>
+            <span class="honneur-cta">Lire le portrait</span>
+          </div>
+        `;
+        card.addEventListener('click', () => openMemberSummary(m));
+        honneurGrid.appendChild(card);
+      });
+    }
+  }
+
   function openMemberSummary(member) {
-    activeMember = member;
     clickStage = 1;
     focusPhoto.src = member.photo;
     focusPhoto.alt = member.nom;
     focusName.textContent = member.nom;
-    focusRole.textContent = member.fonction;
+    focusRole.textContent = member.secteur ? `${member.fonction} · ${member.secteur}` : member.fonction;
     focusSummary.textContent = member.resume;
-    focusBio.textContent = `${member.bio}\n\nMembre actif du Cercle International du Château de Miremont — profil généré automatiquement depuis la base de données du comité.`;
+    focusBio.textContent = member.bio || `${member.resume}\n\nMembre du Cercle International du Château de Miremont.`;
     stepBadge.textContent = '1er clic · Aperçu';
     ctaHint.textContent = 'Cliquer sur la fiche pour la biographie complète →';
     focusCard.classList.remove('expanded');
@@ -96,7 +172,7 @@
       clickStage = 2;
       focusCard.classList.add('expanded');
       stepBadge.textContent = '2e clic · Biographie complète';
-      ctaHint.textContent = 'Cliquer à nouveau pour revenir à la roue ↺';
+      ctaHint.textContent = 'Cliquer à nouveau pour refermer ↺';
     } else if (clickStage === 2) {
       closeOverlay();
     }
@@ -104,7 +180,6 @@
 
   function closeOverlay() {
     clickStage = 0;
-    activeMember = null;
     backdrop.classList.remove('open');
     focusCard.classList.remove('expanded');
   }
@@ -113,13 +188,11 @@
     e.stopPropagation();
     advanceClickStage();
   });
-
   backdrop.addEventListener('click', closeOverlay);
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && clickStage > 0) closeOverlay();
   });
 
-  // Drag & wheel rotation
   wheelStage.addEventListener('pointerdown', (e) => {
     isDragging = true;
     dragMoved = false;
@@ -139,7 +212,6 @@
     angle += (e.deltaY + e.deltaX) * 0.0008;
   }, { passive: false });
 
-  // View toggle
   btnWheel.addEventListener('click', () => {
     btnWheel.classList.add('active');
     btnDir.classList.remove('active');
@@ -153,7 +225,6 @@
     directoryView.classList.add('active');
   });
 
-  // Animation loop: tilted elliptical 3D orbit (inspired by Image wheel.png)
   function render() {
     if (!isHovering && !isDragging && clickStage === 0) {
       angle += velocity;
@@ -161,18 +232,16 @@
     const n = cards.length || 1;
     const rx = Math.min(window.innerWidth * 0.39, 440);
     const ry = Math.min(window.innerWidth * 0.13, 145);
-    const tilt = -0.12; // subtle diagonal tilt
+    const tilt = -0.12;
 
     for (let i = 0; i < n; i++) {
       const a = angle + (i / n) * Math.PI * 2;
       const x0 = Math.cos(a) * rx;
       const y0 = Math.sin(a) * ry;
-      // Rotate ellipse slightly for elegance
       const x = x0 * Math.cos(tilt) - y0 * Math.sin(tilt);
       const y = x0 * Math.sin(tilt) + y0 * Math.cos(tilt);
 
-      // Depth: sin(a) from -1 (back) to +1 (front)
-      const depth = (Math.sin(a) + 1) / 2; // 0..1
+      const depth = (Math.sin(a) + 1) / 2;
       const scale = 0.56 + depth * 0.62;
       const opacity = 0.32 + depth * 0.68;
       const zIndex = Math.round(depth * 100);
@@ -186,7 +255,11 @@
     requestAnimationFrame(render);
   }
 
+  buildSectorFilters();
+  updateCenterLabel();
   buildWheel();
   buildDirectory();
+  buildHonneur();
   requestAnimationFrame(render);
 })();
+

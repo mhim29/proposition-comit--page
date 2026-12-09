@@ -25,12 +25,13 @@
     <p class="eyebrow">Qui sommes-nous · Prototype interactif</p>
     <h2>Les Membres du Cercle</h2>
     <p>Survolez un portrait pour découvrir le membre · 1er clic : résumé · 2e clic : biographie complète · 3e clic : retour au cercle.</p>
+    <nav id="sectorFilters" class="sector-filters" aria-label="Filtrer par secteur"></nav>
   </section>
 
   <main id="wheelStage" class="wheel-stage" aria-label="Roue interactive des membres du comité">
     <div class="orbit-halo"></div>
     <div class="wheel-center-hint">
-      <span>Le Cercle</span>
+      <span id="wheelCenterTitle">Le Cercle</span>
       <small id="memberCount"></small>
     </div>
     <div id="wheelRing" class="wheel-ring"></div>
@@ -38,9 +39,24 @@
 
   <section id="directoryView" class="directory-view" aria-label="Vue annuaire du comité"></section>
 
-  <footer class="stage-footer">
+  <p class="stage-hint">
     Glissez horizontalement ou utilisez la molette pour faire tourner le cercle · Données chargées dynamiquement depuis <code>comite.json</code>
-  </footer>
+  </p>
+
+  <!-- Section Membres d'Honneur (style éditorial Comptoir de Miremont / Chroniques patrimoniales) -->
+  <section id="honneurSection" class="honneur-section" aria-labelledby="honneurTitle">
+    <div class="honneur-container">
+      <header class="honneur-header">
+        <p class="honneur-eyebrow">Patronage &amp; Distinction</p>
+        <h2 id="honneurTitle">Les Membres d'Honneur</h2>
+        <div class="honneur-rule"></div>
+        <p class="honneur-lead">Personnalités d'exception qui accompagnent le rayonnement patrimonial, culturel et diplomatique du Château de Miremont.</p>
+      </header>
+
+      <div id="marraineSlot" class="marraine-slot"></div>
+      <div id="honneurGrid" class="honneur-grid"></div>
+    </div>
+  </section>
 
   <!-- 3-Click Focus Modal -->
   <div id="focusBackdrop" class="focus-backdrop" role="dialog" aria-modal="true" aria-labelledby="focusName">

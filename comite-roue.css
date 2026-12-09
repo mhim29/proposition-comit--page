@@ -446,11 +446,271 @@ body {
   color: var(--gold-light);
 }
 
-.stage-footer {
+.stage-hint {
   text-align: center;
-  padding: 12px 24px 22px;
+  padding: 6px 24px 36px;
   font-size: 0.8rem;
   color: rgba(245, 240, 230, 0.62);
+}
+
+/* Sector Filter Bar */
+.sector-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.filter-chip {
+  background: rgba(245, 240, 230, 0.06);
+  color: var(--cream);
+  border: 1px solid rgba(207, 166, 88, 0.35);
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--gold-light);
+  background: rgba(207, 166, 88, 0.16);
+}
+
+.filter-chip.active {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Section Membres d'Honneur — Style éditorial Comptoir de Miremont
+   Fond Crème Papier d'Art #F5F0E6, zoom léger sur photos au survol
+   ========================================================================== */
+.honneur-section {
+  background: var(--cream);
+  color: var(--charcoal);
+  padding: 76px 32px 92px;
+  border-top: 2px solid var(--gold);
+}
+
+.honneur-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.honneur-header {
+  text-align: center;
+  max-width: 660px;
+  margin: 0 auto 48px;
+}
+
+.honneur-eyebrow {
+  font-size: 0.76rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-bottom: 10px;
+}
+
+.honneur-header h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+
+.honneur-rule {
+  width: 64px;
+  height: 1.5px;
+  background: var(--gold);
+  margin: 0 auto 16px;
+}
+
+.honneur-lead {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--taupe);
+}
+
+/* Marraine — Carte éditoriale mise en majesté en haut */
+.marraine-slot {
+  margin-bottom: 44px;
+}
+
+.marraine-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  background: var(--cream-soft);
+  border: 1px solid rgba(107, 91, 77, 0.24);
+  border-top: 3px solid var(--gold);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.marraine-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 20px 46px rgba(0, 31, 63, 0.12);
+}
+
+.marraine-media {
+  overflow: hidden;
+  background: var(--navy);
+  aspect-ratio: 1 / 1;
+}
+
+.marraine-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.marraine-card:hover .marraine-media img {
+  transform: scale(1.06);
+}
+
+.marraine-content {
+  padding: 36px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.honneur-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: rgba(207, 166, 88, 0.24);
+  border: 1px solid rgba(207, 166, 88, 0.55);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.marraine-content h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  color: var(--navy);
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+
+.marraine-content p {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--charcoal);
+  margin-bottom: 18px;
+}
+
+.honneur-cta {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--navy);
+  border-bottom: 1px solid var(--gold);
+  align-self: flex-start;
+  padding-bottom: 2px;
+}
+
+/* Grille flex des autres Membres d'Honneur — 2 lignes de 5 sur grand écran */
+.honneur-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+
+.honneur-card {
+  flex: 0 1 calc((100% - 88px) / 5);
+  min-width: 210px;
+  background: var(--cream-soft);
+  border: 1px solid rgba(107, 91, 77, 0.22);
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.honneur-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(0, 31, 63, 0.11);
+}
+
+.honneur-media {
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: var(--navy);
+}
+
+.honneur-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.honneur-card:hover .honneur-media img {
+  transform: scale(1.06);
+}
+
+.honneur-card-body {
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.honneur-card-body h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.honneur-card-body .honneur-role {
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-bottom: 6px;
+}
+
+.honneur-card-body .honneur-keywords {
+  font-size: 0.82rem;
+  color: var(--charcoal);
+  margin-bottom: 14px;
+  flex: 1;
+}
+
+@media (max-width: 1180px) {
+  .honneur-card { flex: 0 1 calc((100% - 44px) / 3); }
+}
+
+@media (max-width: 780px) {
+  .honneur-card { flex: 0 1 calc((100% - 22px) / 2); }
+  .marraine-card { grid-template-columns: 1fr; }
+  .marraine-content { padding: 24px; }
+}
+
+@media (max-width: 520px) {
+  .honneur-card { flex: 0 1 100%; }
 }
 
 @media (max-width: 680px) {
